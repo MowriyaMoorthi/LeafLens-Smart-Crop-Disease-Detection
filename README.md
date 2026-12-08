@@ -74,5 +74,93 @@ GitHub: [MowriyaMoorthi](https://github.com/MowriyaMoorthi)
 ![Language Selection](screenshots/13-language-selection.png)
 
 
+## 🏗️ Project Architecture
+
+LeafLens follows an AI-powered architecture to detect crop diseases and provide smart agricultural recommendations.
+
+**Workflow:**
+
+1. **Mobile Application:** Flutter-based application for farmers.
+2. **Backend:** FastAPI handles application requests and communicates with the AI model.
+3. **AI Model:** EfficientNetB0 is used for crop disease classification.
+4. **Prediction:** The detected disease and relevant recommendations are displayed to the user.
+
+### Technologies Used
+
+- **Frontend:** Flutter, Dart
+- **Backend:** Python, FastAPI
+- **AI / Deep Learning:** TensorFlow, EfficientNetB0
+- **Development Tools:** VS Code, Android Studio, Git, GitHub
+
+---
+
+## ⚙️ Installation and Setup
+
+### Prerequisites
+
+- Flutter SDK
+- Python 3.x
+- Android Studio or VS Code
+- Git
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/MowriyaMoorthi/LeafLens-Smart-Crop-Disease-Detection.git
+cd LeafLens-Smart-Crop-Disease-Detection
+```
+
+### 2. Set Up the Mobile Application
+
+```bash
+cd mobile_app
+flutter pub get
+flutter run
+```
+
+### 3. Set Up the Backend
+
+Open a new terminal:
+
+```bash
+cd backend
+python -m venv venv
+```
+
+Activate the virtual environment on Windows:
+
+```bash
+venv\Scripts\activate
+```
+
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Run the backend using the project's configured FastAPI entry point.
+
+---
+
+## 🚀 Future Enhancements
+
+- Improve crop disease detection accuracy.
+- Support more crop varieties and plant diseases.
+- Enhance AI-based treatment recommendations.
+- Improve multilingual support for farmers.
+- Add more intelligent farming insights.
+- Enhance overall application performance and usability.
+
+---
+
+## 👩‍💻 Developed By
+
+**Mowriya M**
+
+GitHub: [MowriyaMoorthi](https://github.com/MowriyaMoorthi)
+
+Project: **LeafLens – AI-Powered Smart Crop Disease Detection and Treatment Recommendation System**
+
 
 
